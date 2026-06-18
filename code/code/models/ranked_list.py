@@ -8,6 +8,47 @@ def generate_n_random_numbers_that_sum_one(number_n):
     sum_den = np.sum(den)
     return list(den/sum_den)
 
+class RankedListModel(Model):
+    """Alias for GSPModel for backward compatibility"""
+    @classmethod
+    def code(cls):
+        return 'ranked_list'
+    
+    @classmethod
+    def feature(cls):
+        return ['betas',
+                'ranked_lists',
+                'k_probs',
+                'k_list']
+    
+    @classmethod
+    def from_data(cls, data):
+        return GSPModel(data['products'], data['ranked_lists'], data['betas'], data['k_probs'], data['k_list'])
+    
+    @classmethod
+    def initialize_MultiType_groundtruth(cls, products, num_customer_types, folder):
+        return GSPModel.initialize_MultiType_groundtruth(products, num_customer_types, folder)
+    
+    def __init__(self, products, ranked_lists, betas, k_probs, k_list):
+        self._gsp_model = GSPModel(products, ranked_lists, betas, k_probs, k_list)
+        super(RankedListModel, self).__init__(products)
+        self.ranked_lists = ranked_lists
+        self.betas = betas
+        self.k_probs = k_probs
+        self.k_list = k_list
+
+    def probability_of(self, transaction):
+        return self._gsp_model.probability_of(transaction)
+
+    def beta_for(self, ranked_list_number):
+        return self._gsp_model.beta_for(ranked_list_number)
+
+    def compatible_k(self, ranked_list, transaction):
+        return self._gsp_model.compatible_k(ranked_list, transaction)
+
+    def data(self):
+        return self._gsp_model.data()
+
 class GSPModel(Model):
     @classmethod
     def code(cls):

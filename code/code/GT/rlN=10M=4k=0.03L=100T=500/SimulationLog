@@ -1,52 +1,76 @@
-2024-09-20 22:23:41,056 Train INFO: Namespace(logger=<Logger Train (INFO)>, name=None, gpu='0', device=None, gamma=1, epsilon_decay=0.998, epoch_num=40, batch_size=1, layer='128_64', lr=1e-05, num_steps=10, h=2, w=[64, 128], nn_out=64, share_lr=0.001, actor_lr=0.001, critic_lr=0.001, em_lr=0.001, step=100, lr_min=1e-05, e_rate=0.1, a_rate=1, c_rate=1, lr_decay_lambda=0.999, shape=True, cus_onehot=False, cus_embedding_dim=4, t_embedding_dim=1, GR_Train=False, GR_Test=True, MLP=False, CM='mc', DQN=False, load=False, only_test_Benchmark=False, only_test_DRL=False, UB=False, training_curves=True, detail=False, GT='rl', stream='0', saved_time_stream='2024-09-20-19-03-26', folder='rlN=10M=4k=0.03', seed_range=10, net_seed=0, seed=0, info=True, k=0.03, cardinality=4, ini_inv=12, num_products=10, products=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], num_cus_types=4, rank_list=None, cus_type=None, seg_prob=None, seqdata=None, transdata=None)
-2024-09-20 22:23:41,056 Train INFO: GT/rlN=10M=4k=0.03/SimulationLog
-2024-09-20 22:23:41,057 Train INFO: prices:[15.75162278 16.35482199 16.56380817 18.17324774 18.23220256 19.04145064
+2026-06-16 09:04:05,711 Train INFO: Namespace(logger=<Logger Train (INFO)>, name=None, gpu='0', device=None, gamma=1, epsilon_decay=0.998, epoch_num=40, batch_size=1, layer='128_64', lr=1e-05, num_steps=10, h=2, w=[64, 64], nn_out=64, share_lr=0.001, actor_lr=0.001, critic_lr=0.001, em_lr=0.001, step=100, lr_min=1e-05, e_rate=0.1, a_rate=1, c_rate=1, lr_decay_lambda=0.999, shape=True, cus_onehot=False, cus_embedding_dim=4, t_embedding_dim=1, GR_Train=False, GR_Test=True, PG=False, PPO=False, MLP=False, CM='mc', DQN=False, load=False, only_test_Benchmark=False, only_test_DRL=False, only_test_DQN=False, UB=False, UB_assortment=False, training_curves=True, detail=False, GT='rl', stream='0', saved_time_stream='2024-12-13-10-40-21', folder='rlN=10M=4k=0.03L=100T=500', seed_range=10, net_seed=0, seed=0, info=True, k=0.03, L=100, T=500, cardinality=4, ini_inv=10, num_products=10, products=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], num_cus_types=4, rank_list=None, cus_type=None, seg_prob=None, seqdata=None, transdata=None)
+2026-06-16 09:04:05,711 Train INFO: GT/rlN=10M=4k=0.03L=100T=500/SimulationLog
+2026-06-16 09:04:05,711 Train INFO: prices:[15.75162278 16.35482199 16.56380817 18.17324774 18.23220256 19.04145064
  19.6884117  20.7278405  23.37659501 24.45494141]
-2024-09-20 22:23:59,414 Train INFO: customer type: 0
-2024-09-20 22:34:23,948 Train INFO: Training Epoch: 1/10 , Training LL: -1.017 
-2024-09-20 22:34:24,653 Train INFO: Training Epoch: 2/10 , Training LL: -0.692 
-2024-09-20 22:34:25,397 Train INFO: Training Epoch: 3/10 , Training LL: -0.664 
-2024-09-20 22:34:26,138 Train INFO: Training Epoch: 4/10 , Training LL: -0.652 
-2024-09-20 22:34:26,884 Train INFO: Training Epoch: 5/10 , Training LL: -0.645 
-2024-09-20 22:34:27,603 Train INFO: Training Epoch: 6/10 , Training LL: -0.641 
-2024-09-20 22:34:28,352 Train INFO: Training Epoch: 7/10 , Training LL: -0.639 
-2024-09-20 22:34:29,097 Train INFO: Training Epoch: 8/10 , Training LL: -0.636 
-2024-09-20 22:34:29,636 Train INFO: Training Epoch: 9/10 , Training LL: -0.634 
-2024-09-20 22:34:30,101 Train INFO: Training Epoch: 10/10 , Training LL: -0.633 
-2024-09-20 22:34:30,197 Train INFO: Testing LL - mnl: -0.722, lcmnl: -0.699, rcs: -0.725, mc: -0.600, assort_net: -0.612.
-2024-09-20 22:34:30,200 Train INFO: customer type: 1
-2024-09-20 22:45:39,274 Train INFO: Training Epoch: 1/10 , Training LL: -1.400 
-2024-09-20 22:45:39,919 Train INFO: Training Epoch: 2/10 , Training LL: -1.267 
-2024-09-20 22:45:40,620 Train INFO: Training Epoch: 3/10 , Training LL: -1.235 
-2024-09-20 22:45:41,639 Train INFO: Training Epoch: 4/10 , Training LL: -1.220 
-2024-09-20 22:45:42,330 Train INFO: Training Epoch: 5/10 , Training LL: -1.212 
-2024-09-20 22:45:43,018 Train INFO: Training Epoch: 6/10 , Training LL: -1.208 
-2024-09-20 22:45:45,301 Train INFO: Training Epoch: 7/10 , Training LL: -1.205 
-2024-09-20 22:45:46,480 Train INFO: Training Epoch: 8/10 , Training LL: -1.202 
-2024-09-20 22:45:50,232 Train INFO: Training Epoch: 9/10 , Training LL: -1.200 
-2024-09-20 22:45:51,370 Train INFO: Training Epoch: 10/10 , Training LL: -1.199 
-2024-09-20 22:45:51,458 Train INFO: Testing LL - mnl: -1.318, lcmnl: -1.264, rcs: -1.323, mc: -1.157, assort_net: -1.182.
-2024-09-20 22:45:51,464 Train INFO: customer type: 2
-2024-09-20 22:57:56,851 Train INFO: Training Epoch: 1/10 , Training LL: -1.633 
-2024-09-20 22:57:57,475 Train INFO: Training Epoch: 2/10 , Training LL: -1.556 
-2024-09-20 22:57:58,112 Train INFO: Training Epoch: 3/10 , Training LL: -1.525 
-2024-09-20 22:57:58,733 Train INFO: Training Epoch: 4/10 , Training LL: -1.510 
-2024-09-20 22:57:59,352 Train INFO: Training Epoch: 5/10 , Training LL: -1.503 
-2024-09-20 22:58:00,045 Train INFO: Training Epoch: 6/10 , Training LL: -1.499 
-2024-09-20 22:58:00,774 Train INFO: Training Epoch: 7/10 , Training LL: -1.496 
-2024-09-20 22:58:01,484 Train INFO: Training Epoch: 8/10 , Training LL: -1.493 
-2024-09-20 22:58:02,191 Train INFO: Training Epoch: 9/10 , Training LL: -1.492 
-2024-09-20 22:58:02,907 Train INFO: Training Epoch: 10/10 , Training LL: -1.490 
-2024-09-20 22:58:03,109 Train INFO: Testing LL - mnl: -1.594, lcmnl: -1.582, rcs: -1.572, mc: -1.470, assort_net: -1.505.
-2024-09-20 22:58:03,115 Train INFO: customer type: 3
-2024-09-20 23:09:59,001 Train INFO: Training Epoch: 1/10 , Training LL: -1.672 
-2024-09-20 23:09:59,829 Train INFO: Training Epoch: 2/10 , Training LL: -1.612 
-2024-09-20 23:10:00,586 Train INFO: Training Epoch: 3/10 , Training LL: -1.587 
-2024-09-20 23:10:01,310 Train INFO: Training Epoch: 4/10 , Training LL: -1.576 
-2024-09-20 23:10:02,004 Train INFO: Training Epoch: 5/10 , Training LL: -1.569 
-2024-09-20 23:10:02,711 Train INFO: Training Epoch: 6/10 , Training LL: -1.564 
-2024-09-20 23:10:03,429 Train INFO: Training Epoch: 7/10 , Training LL: -1.562 
-2024-09-20 23:10:04,153 Train INFO: Training Epoch: 8/10 , Training LL: -1.559 
-2024-09-20 23:10:04,879 Train INFO: Training Epoch: 9/10 , Training LL: -1.557 
-2024-09-20 23:10:05,601 Train INFO: Training Epoch: 10/10 , Training LL: -1.556 
-2024-09-20 23:10:05,702 Train INFO: Testing LL - mnl: -1.688, lcmnl: -1.663, rcs: -1.656, mc: -1.572, assort_net: -1.580.
+2026-06-16 09:04:24,721 Train INFO: customer type: 0
+2026-06-16 09:04:32,327 Train INFO: elapsed_time for mnl:7.586666822433472
+2026-06-16 09:04:32,327 Train INFO: elapsed_time for rcs:0.000274658203125
+2026-06-16 09:09:37,044 Train INFO: elapsed_time for lcmnl:304.7167863845825
+2026-06-16 09:14:37,964 Train INFO: elapsed_time for mc:300.9194700717926
+2026-06-16 09:14:43,346 Train INFO: Training Epoch: 1/10 , Training LL: -1.744 
+2026-06-16 09:14:43,914 Train INFO: Training Epoch: 2/10 , Training LL: -1.711 
+2026-06-16 09:14:44,424 Train INFO: Training Epoch: 3/10 , Training LL: -1.708 
+2026-06-16 09:14:44,883 Train INFO: Training Epoch: 4/10 , Training LL: -1.706 
+2026-06-16 09:14:45,343 Train INFO: Training Epoch: 5/10 , Training LL: -1.704 
+2026-06-16 09:14:45,810 Train INFO: Training Epoch: 6/10 , Training LL: -1.703 
+2026-06-16 09:14:46,369 Train INFO: Training Epoch: 7/10 , Training LL: -1.702 
+2026-06-16 09:14:46,859 Train INFO: Training Epoch: 8/10 , Training LL: -1.700 
+2026-06-16 09:14:47,324 Train INFO: Training Epoch: 9/10 , Training LL: -1.699 
+2026-06-16 09:14:47,780 Train INFO: Training Epoch: 10/10 , Training LL: -1.698 
+2026-06-16 09:14:47,780 Train INFO: elapsed_time for assort_net:9.81607437133789
+2026-06-16 09:14:47,927 Train INFO: In-sample Testing LL - mnl: -1.713, lcmnl: -1.710, rcs: -1.842, mc: -1.695, assort_net: -1.697.
+2026-06-16 09:14:48,009 Train INFO: Testing LL - mnl: -1.702, lcmnl: -1.700, rcs: -1.815, mc: -1.688, assort_net: -1.695.
+2026-06-16 09:14:48,010 Train INFO: customer type: 1
+2026-06-16 09:15:00,694 Train INFO: elapsed_time for mnl:12.664659261703491
+2026-06-16 09:15:00,694 Train INFO: elapsed_time for rcs:8.511543273925781e-05
+2026-06-16 09:20:02,065 Train INFO: elapsed_time for lcmnl:301.37099599838257
+2026-06-16 09:25:02,799 Train INFO: elapsed_time for mc:300.73343563079834
+2026-06-16 09:25:03,508 Train INFO: Training Epoch: 1/10 , Training LL: -1.741 
+2026-06-16 09:25:04,012 Train INFO: Training Epoch: 2/10 , Training LL: -1.725 
+2026-06-16 09:25:04,602 Train INFO: Training Epoch: 3/10 , Training LL: -1.722 
+2026-06-16 09:25:05,217 Train INFO: Training Epoch: 4/10 , Training LL: -1.720 
+2026-06-16 09:25:05,826 Train INFO: Training Epoch: 5/10 , Training LL: -1.719 
+2026-06-16 09:25:06,507 Train INFO: Training Epoch: 6/10 , Training LL: -1.718 
+2026-06-16 09:25:07,035 Train INFO: Training Epoch: 7/10 , Training LL: -1.718 
+2026-06-16 09:25:07,587 Train INFO: Training Epoch: 8/10 , Training LL: -1.717 
+2026-06-16 09:25:08,098 Train INFO: Training Epoch: 9/10 , Training LL: -1.717 
+2026-06-16 09:25:08,584 Train INFO: Training Epoch: 10/10 , Training LL: -1.715 
+2026-06-16 09:25:08,585 Train INFO: elapsed_time for assort_net:5.785429954528809
+2026-06-16 09:25:08,760 Train INFO: In-sample Testing LL - mnl: -1.726, lcmnl: -1.725, rcs: -1.818, mc: -1.715, assort_net: -1.714.
+2026-06-16 09:25:08,841 Train INFO: Testing LL - mnl: -1.727, lcmnl: -1.727, rcs: -1.831, mc: -1.721, assort_net: -1.720.
+2026-06-16 09:25:08,842 Train INFO: customer type: 2
+2026-06-16 09:25:15,127 Train INFO: elapsed_time for mnl:6.2629616260528564
+2026-06-16 09:25:15,127 Train INFO: elapsed_time for rcs:1.9311904907226562e-05
+2026-06-16 09:27:53,350 Train INFO: elapsed_time for lcmnl:158.22305727005005
+2026-06-16 09:32:52,500 Train INFO: elapsed_time for mc:299.1497890949249
+2026-06-16 09:32:53,038 Train INFO: Training Epoch: 1/10 , Training LL: -1.750 
+2026-06-16 09:32:53,549 Train INFO: Training Epoch: 2/10 , Training LL: -1.732 
+2026-06-16 09:32:53,990 Train INFO: Training Epoch: 3/10 , Training LL: -1.728 
+2026-06-16 09:32:54,470 Train INFO: Training Epoch: 4/10 , Training LL: -1.725 
+2026-06-16 09:32:54,915 Train INFO: Training Epoch: 5/10 , Training LL: -1.724 
+2026-06-16 09:32:55,360 Train INFO: Training Epoch: 6/10 , Training LL: -1.723 
+2026-06-16 09:32:55,810 Train INFO: Training Epoch: 7/10 , Training LL: -1.722 
+2026-06-16 09:32:56,362 Train INFO: Training Epoch: 8/10 , Training LL: -1.721 
+2026-06-16 09:32:56,813 Train INFO: Training Epoch: 9/10 , Training LL: -1.721 
+2026-06-16 09:32:57,325 Train INFO: Training Epoch: 10/10 , Training LL: -1.721 
+2026-06-16 09:32:57,325 Train INFO: elapsed_time for assort_net:4.824850559234619
+2026-06-16 09:32:57,590 Train INFO: In-sample Testing LL - mnl: -1.734, lcmnl: -1.734, rcs: -1.824, mc: -1.719, assort_net: -1.718.
+2026-06-16 09:32:57,716 Train INFO: Testing LL - mnl: -1.727, lcmnl: -1.727, rcs: -1.824, mc: -1.717, assort_net: -1.718.
+2026-06-16 09:32:57,716 Train INFO: customer type: 3
+2026-06-16 09:33:01,504 Train INFO: elapsed_time for mnl:3.760810136795044
+2026-06-16 09:33:01,504 Train INFO: elapsed_time for rcs:1.7642974853515625e-05
+2026-06-16 09:38:00,473 Train INFO: elapsed_time for lcmnl:298.96859645843506
+2026-06-16 09:43:01,757 Train INFO: elapsed_time for mc:301.2835502624512
+2026-06-16 09:43:02,222 Train INFO: Training Epoch: 1/10 , Training LL: -1.742 
+2026-06-16 09:43:02,735 Train INFO: Training Epoch: 2/10 , Training LL: -1.724 
+2026-06-16 09:43:03,152 Train INFO: Training Epoch: 3/10 , Training LL: -1.721 
+2026-06-16 09:43:03,577 Train INFO: Training Epoch: 4/10 , Training LL: -1.719 
+2026-06-16 09:43:04,271 Train INFO: Training Epoch: 5/10 , Training LL: -1.717 
+2026-06-16 09:43:04,689 Train INFO: Training Epoch: 6/10 , Training LL: -1.717 
+2026-06-16 09:43:05,103 Train INFO: Training Epoch: 7/10 , Training LL: -1.716 
+2026-06-16 09:43:05,527 Train INFO: Training Epoch: 8/10 , Training LL: -1.715 
+2026-06-16 09:43:05,951 Train INFO: Training Epoch: 9/10 , Training LL: -1.715 
+2026-06-16 09:43:06,378 Train INFO: Training Epoch: 10/10 , Training LL: -1.714 
+2026-06-16 09:43:06,378 Train INFO: elapsed_time for assort_net:4.621180295944214
+2026-06-16 09:43:06,525 Train INFO: In-sample Testing LL - mnl: -1.728, lcmnl: -1.729, rcs: -1.852, mc: -1.713, assort_net: -1.712.
+2026-06-16 09:43:06,601 Train INFO: Testing LL - mnl: -1.720, lcmnl: -1.720, rcs: -1.856, mc: -1.707, assort_net: -1.707.

@@ -1,5 +1,5 @@
 from estimation.optimization import Settings
-from numpy.linalg import linalg
+import numpy.linalg as linalg
 import time
 from utils import time_for_optimization
 NLP_LOWER_BOUND_INF = -1e19

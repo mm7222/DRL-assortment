@@ -1,6 +1,11 @@
 import numpy as np
-import gurobipy as gp
-from gurobipy import *
+
+try:
+    import gurobipy as gp
+    from gurobipy import *
+except ImportError:
+    gp = None
+
 from itertools import combinations
 import scipy.sparse as sp
 from GT.transactions_arrival import Transaction

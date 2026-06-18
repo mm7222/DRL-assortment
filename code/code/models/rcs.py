@@ -1,7 +1,12 @@
 from models.__init__ import Model
 import numpy as np
-import gurobipy as gp
-from gurobipy import GRB 
+
+try:
+    import gurobipy as gp
+    from gurobipy import GRB
+except ImportError:
+    gp = None
+    GRB = None 
 
 class RcsModel(Model):
     @classmethod
@@ -45,6 +50,17 @@ class RcsModel(Model):
         return self.alpha
     
     def estimate_from_transaction(self, products, transaction):
+        if gp is None:
+            import warnings
+            warnings.warn("Gurobi is not available. Using default RCS parameters.")
+            # Set default parameters
+            n = len(products)
+            self.products = products
+            self.alpha = [1.0 / (i + 1) for i in range(n)]  # Default alpha values
+            self.preference_order = list(range(n))
+            self.runtime = 0
+            return
+        
         env = gp.Env(empty=True)
         env.setParam("OutputFlag",0)
         env.start()

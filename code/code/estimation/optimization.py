@@ -1,5 +1,14 @@
-import cplex
-from gurobipy import Model, GRB
+try:
+    import cplex
+except ImportError:
+    cplex = None
+
+try:
+    from gurobipy import Model, GRB
+except ImportError:
+    Model = None
+    GRB = None
+
 from scipy.optimize import minimize
 import time
 from numpy import array

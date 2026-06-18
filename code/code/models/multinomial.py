@@ -5,8 +5,16 @@ import numpy as np
 from numpy import ones
 import time 
 import scipy
-import gurobipy as gp
-import cvxpy as cp
+
+try:
+    import gurobipy as gp
+except ImportError:
+    gp = None
+
+try:
+    import cvxpy as cp
+except ImportError:
+    cp = None
 
 class MultinomiallogitModel(Model):
     @classmethod#Class methods can be called on the class without creating an instance.
